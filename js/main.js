@@ -64,6 +64,8 @@
   var wide = window.matchMedia('(min-width: 900px)');
   function loadHero() {
     var src = wide.matches ? hv.dataset.srcDesktop : hv.dataset.srcMobile;
+    var poster = wide.matches ? hv.dataset.posterDesktop : hv.dataset.posterMobile;
+    if (poster) hv.setAttribute('poster', poster);
     if (hv.getAttribute('src') !== src) { hv.setAttribute('src', src); }
     if (!reduce) { var p = hv.play(); if (p && p.catch) p.catch(function () {}); }
   }

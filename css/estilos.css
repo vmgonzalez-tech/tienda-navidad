@@ -87,16 +87,24 @@ ul,ol{padding:0;list-style:none}
 .scroll-cue{display:none}
 
 @media (min-width:900px){
-  .hero{align-items:center}
-  .hero-media{left:auto;width:64%;background-image:url(../assets/img/hero-escritorio-poster.jpg);-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 38%);mask-image:linear-gradient(to right,transparent 0%,#000 38%)}
-  .hero-scrim{background:linear-gradient(to right,rgba(251,244,228,.9) 0%,rgba(251,244,228,.55) 30%,rgba(251,244,228,0) 52%)}
-  .hero-content{padding:130px 0 80px}
+  .hero{align-items:center;justify-content:space-between;gap:clamp(28px,4vw,56px);padding:100px max(20px,calc((100vw - 1180px)/2)) 64px;box-sizing:border-box}
+  .hero-content{order:1}
+  .hero-media{order:2;position:relative;inset:auto;z-index:2;flex:0 0 auto;height:min(calc(100svh - 128px),1936px);max-height:min(calc(100svh - 128px),calc(46vw * 1936 / 1080));aspect-ratio:1080/1936;width:auto;max-width:min(1080px,46vw);border-radius:28px;overflow:hidden;border:3px solid var(--gold);box-shadow:var(--shadow);background:#1a120c url(../assets/img/hero-escritorio-poster.jpg) center/contain no-repeat;-webkit-mask-image:none;mask-image:none}
+  .hero-media video{object-fit:contain;background:#1a120c}
+  .hero-scrim{display:none}
+  .hero-content{width:auto;margin:0;flex:1 1 0;min-width:0;max-width:620px;padding:20px 0}
   .hero-content>*{max-width:600px}
   .hero-content>.hero-title{max-width:none}
-  .hero-title{font-size:clamp(6rem,9.4vw,9.6rem);line-height:.98}
-  .video-toggle{top:auto;bottom:26px;right:26px}
-  .scroll-cue{display:block;position:absolute;left:50%;bottom:22px;width:26px;height:44px;border:2px solid var(--green);border-radius:20px;z-index:3;transform:translateX(-50%)}
+  .hero-title{font-size:clamp(5.4rem,8.6vw,9.2rem);line-height:.98}
+  .video-toggle{top:auto;bottom:16px;right:16px}
+  .scroll-cue{display:block;position:absolute;left:50%;bottom:18px;width:26px;height:44px;border:2px solid var(--green);border-radius:20px;z-index:3;transform:translateX(-50%)}
   .scroll-cue span{position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--green);animation:cue 1.8s ease-in-out infinite}
+}
+@media (min-width:900px) and (min-resolution:2dppx){
+  .hero-media{max-width:min(540px,46vw);max-height:min(calc(100svh - 128px),968px)}
+}
+@media (min-width:900px) and (min-resolution:3dppx){
+  .hero-media{max-width:min(360px,46vw);max-height:min(calc(100svh - 128px),645px)}
 }
 @keyframes cue{0%{transform:translateY(0);opacity:1}80%{transform:translateY(14px);opacity:0}100%{opacity:0}}
 

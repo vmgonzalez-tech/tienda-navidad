@@ -35,8 +35,14 @@
 <section class="hero" aria-labelledby="hero-titulo">
   <div class="hero-bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
   <div class="hero-media" id="heroMedia">
-    <video id="heroVideo" muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"
+    <video id="heroVideo" width="1080" height="1936" muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"
+           poster="assets/img/hero-movil-poster.jpg"
+           data-poster-desktop="assets/img/hero-escritorio-poster.jpg"
+           data-poster-mobile="assets/img/hero-movil-poster.jpg"
            data-src-desktop="assets/video/hero-escritorio.mp4" data-src-mobile="assets/video/hero-movil.mp4"></video>
+    <button class="video-toggle" id="videoToggle" type="button" aria-pressed="false" aria-label="Pausar la animación de fondo">
+      <span class="vt-icon" aria-hidden="true"></span><span class="vt-text">Pausar animación</span>
+    </button>
   </div>
   <div class="hero-scrim" aria-hidden="true"></div>
 
@@ -56,9 +62,6 @@
     </ul>
   </div>
 
-  <button class="video-toggle" id="videoToggle" type="button" aria-pressed="false" aria-label="Pausar la animación de fondo">
-    <span class="vt-icon" aria-hidden="true"></span><span class="vt-text">Pausar animación</span>
-  </button>
   <a class="scroll-cue" href="#intro" aria-label="Bajar al contenido"><span></span></a>
 </section>
 
