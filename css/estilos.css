@@ -167,7 +167,10 @@ ul,ol{padding:0;list-style:none}
 .card-title span{display:block;font-style:italic;font-weight:500;font-size:.62em;color:var(--gold-dark);margin-top:4px}
 .card-sub{font-weight:700;color:var(--ink)}
 .ticks{margin:18px 0 12px;display:grid;gap:12px;flex:0 0 auto;align-content:start}
-.card .price{margin-top:auto}
+.card .price-block{margin-top:auto}
+.card .price{margin-top:0}
+.price-launch{margin:0 0 8px;font:700 .88rem/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold-dark)}
+.card-best .price-launch{color:var(--gold-light)}
 .ticks li{position:relative;padding-left:32px;font-size:1.05rem;line-height:1.5}
 .ticks li::before{content:"";position:absolute;left:4px;top:.5em;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(181,138,46,.22)}
 .price{font-family:var(--serif);font-weight:600;font-size:3.6rem;line-height:1;color:var(--green)}
