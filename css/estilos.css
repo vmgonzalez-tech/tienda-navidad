@@ -185,6 +185,9 @@ ul,ol{padding:0;list-style:none}
 @media (min-width:980px){.card-best{transform:translateY(-14px)}.card-best:hover{transform:translateY(-22px)}}
 .honest{margin-top:clamp(44px,6vw,72px);padding:clamp(24px,4vw,44px);border-radius:var(--radius);background:var(--paper);border:2px dashed var(--gold);display:grid;gap:14px}
 .honest h3{font-family:var(--serif);font-size:clamp(1.8rem,3vw,2.4rem);color:var(--green);font-weight:600}
+.honest ul{display:grid;gap:12px;margin:0}
+.honest li{position:relative;padding-left:32px;font-size:1.12rem;line-height:1.5}
+.honest li::before{content:"";position:absolute;left:4px;top:.55em;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(181,138,46,.22)}
 
 /* ---------- Formatos ---------- */
 .formats{background:linear-gradient(180deg,var(--cream),var(--pink-soft))}
