@@ -32,20 +32,23 @@
   });
   setTimeout(function () { document.querySelectorAll('.hero .reveal').forEach(function (el) { el.classList.add('in'); }); }, 60);
 
-  // Frase que se ilumina palabra a palabra con el scroll
+  // Frase que se ilumina palabra a palabra con el scroll (si está en la página)
   var st = document.getElementById('statement');
   var words = [];
-  (function () {
-    var txt = st.textContent.trim().split(/\s+/);
-    st.setAttribute('aria-label', st.textContent.trim());
-    st.textContent = '';
-    txt.forEach(function (w, i) {
-      var s = document.createElement('span'); s.className = 'w'; s.textContent = w; s.setAttribute('aria-hidden', 'true');
-      st.appendChild(s); if (i < txt.length - 1) st.appendChild(document.createTextNode(' '));
-      words.push(s);
-    });
-  })();
+  if (st) {
+    (function () {
+      var txt = st.textContent.trim().split(/\s+/);
+      st.setAttribute('aria-label', st.textContent.trim());
+      st.textContent = '';
+      txt.forEach(function (w, i) {
+        var s = document.createElement('span'); s.className = 'w'; s.textContent = w; s.setAttribute('aria-hidden', 'true');
+        st.appendChild(s); if (i < txt.length - 1) st.appendChild(document.createTextNode(' '));
+        words.push(s);
+      });
+    })();
+  }
   function scrub() {
+    if (!st) return;
     if (reduce) { words.forEach(function (w) { w.classList.add('on'); }); return; }
     var r = st.getBoundingClientRect(), vh = window.innerHeight;
     var p = (vh * 0.85 - r.top) / (r.height + vh * 0.35);
