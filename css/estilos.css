@@ -155,8 +155,8 @@ ul,ol{padding:0;list-style:none}
 .card-art .a2{left:50%;margin-left:-82px;transform:translateY(-12px);z-index:2}
 .card-art .a3{left:50%;margin-left:-6px;transform:rotate(9deg)}
 .card-art.art-print img{height:270px}
-.card-art.art-mockup{height:auto;background:#efe4cc;line-height:0}
-.card-art.art-mockup img{position:static;inset:auto;left:auto;bottom:auto;margin:0;width:100%;height:auto;border:0;border-radius:0;box-shadow:none;transform:none}
+.card-art.art-mockup{height:300px;background:#efe4cc;line-height:0}
+.card-art.art-mockup img{position:absolute;inset:0;left:auto;bottom:auto;margin:0;width:100%;height:100%;object-fit:cover;object-position:center center;border:0;border-radius:0;box-shadow:none;transform:none}
 .card:hover .art-mockup img{transform:scale(1.06)}
 .card:hover .a1{transform:rotate(-13deg) translateX(-12px)}
 .card:hover .a3{transform:rotate(13deg) translateX(12px)}
@@ -166,7 +166,8 @@ ul,ol{padding:0;list-style:none}
 .card-title{font-family:var(--serif);font-weight:600;font-size:clamp(2rem,3.4vw,2.6rem);line-height:1.05;color:var(--green);margin:6px 0 8px}
 .card-title span{display:block;font-style:italic;font-weight:500;font-size:.62em;color:var(--gold-dark);margin-top:4px}
 .card-sub{font-weight:700;color:var(--ink)}
-.ticks{margin:18px 0 22px;display:grid;gap:10px;flex:1}
+.ticks{margin:18px 0 12px;display:grid;gap:12px;flex:0 0 auto;align-content:start}
+.card .price{margin-top:auto}
 .ticks li{position:relative;padding-left:32px;font-size:1.05rem;line-height:1.5}
 .ticks li::before{content:"";position:absolute;left:4px;top:.5em;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(181,138,46,.22)}
 .price{font-family:var(--serif);font-weight:600;font-size:3.6rem;line-height:1;color:var(--green)}
@@ -223,7 +224,15 @@ ul,ol{padding:0;list-style:none}
 .phone:nth-child(even){margin-top:30px}
 .phone-screen{border-radius:26px;overflow:hidden;border:5px solid #0b1710;outline:2px solid var(--gold-light);box-shadow:0 26px 50px -18px rgba(0,0,0,.8);background:#000;line-height:0}
 .phone video{width:100%;height:auto;display:block}
-.anim-note{max-width:760px;margin:20px auto 36px;text-align:center;font-size:1.02rem;color:#e0d6bd}
+.phone-dur{margin-top:10px;text-align:center;font-weight:700;font-size:1.08rem;color:var(--gold-light)}
+.anim-durs{max-width:820px;margin:8px auto 36px}
+.anim-durs-intro{text-align:center;font-size:1.12rem;color:#e9dfc6;margin-bottom:14px}
+.anim-list{list-style:none;margin:0;padding:0;display:grid;gap:0;grid-template-columns:1fr}
+@media (min-width:700px){.anim-list{grid-template-columns:1fr 1fr;column-gap:36px}}
+.anim-list li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-bottom:1px solid rgba(232,200,114,.28);padding:10px 0;font-size:1.08rem;line-height:1.35;color:#e9dfc6}
+.anim-list li:last-child{border-bottom:0}
+@media (min-width:700px){.anim-list li:nth-last-child(2):nth-child(odd){border-bottom:0}}
+.anim-sec{font-weight:800;font-variant-numeric:tabular-nums;color:var(--gold-light);white-space:nowrap;flex:0 0 auto}
 
 /* ---------- Pasos y licencia ---------- */
 .steps{background:var(--paper)}
