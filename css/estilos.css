@@ -169,7 +169,7 @@ ul,ol{padding:0;list-style:none}
 .ticks{margin:18px 0 12px;display:grid;gap:12px;flex:0 0 auto;align-content:start}
 .card .price-block{margin-top:auto}
 .card .price{margin-top:0}
-.price-launch{margin:0 0 8px;font:700 .88rem/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold-dark)}
+.price-launch{margin:0 0 2px;font:700 .88rem/1.15 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold-dark)}
 .card-best .price-launch{color:var(--gold-light)}
 .ticks li{position:relative;padding-left:32px;font-size:1.05rem;line-height:1.5}
 .ticks li::before{content:"";position:absolute;left:4px;top:.5em;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(181,138,46,.22)}
