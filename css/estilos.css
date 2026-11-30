@@ -75,7 +75,7 @@ ul,ol{padding:0;list-style:none}
 .eyebrow em{color:var(--gold-dark)}
 .hero-title{font-family:var(--script);font-weight:400;font-size:clamp(4.6rem,19vw,10.5rem);line-height:.9;margin:8px 0 14px;background:linear-gradient(100deg,#7a5810 0%,#c39a3b 30%,#8d6914 55%,#d9b25a 80%,#7a5810 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:goldmove 9s ease-in-out infinite;padding-bottom:.08em}
 @keyframes goldmove{0%,100%{background-position:0 0}50%{background-position:100% 0}}
-.hero-line{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(1.6rem,4.4vw,2.6rem);line-height:1.15;color:var(--green);max-width:20ch}
+.hero-line{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(1.45rem,3.8vw,2.35rem);line-height:1.2;color:var(--green);max-width:22em}
 .hero-text{margin-top:18px;max-width:34em;color:var(--ink);font-size:clamp(1.15rem,1.1rem + .3vw,1.3rem)}
 .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
 .hero-actions .btn{flex:1 1 220px;max-width:320px}
@@ -112,8 +112,10 @@ ul,ol{padding:0;list-style:none}
   .hero{align-items:flex-start;min-height:100svh;background:var(--cream);animation:none}
   .hero-media{bottom:auto;height:58svh}
   .hero-scrim{bottom:auto;height:58svh;background:linear-gradient(to bottom,rgba(251,244,228,.9) 0,rgba(251,244,228,0) 16%,rgba(251,244,228,0) 52%,var(--cream) 98%)}
-  .hero-content{padding:calc(58svh - 120px) 0 56px}
-  .hero-title{font-size:clamp(4.2rem,17vw,6rem);line-height:.95}
+  .hero-content{padding:calc(58svh - 168px) 0 28px}
+  .hero-title{font-size:clamp(3.8rem,15.5vw,5.4rem);line-height:.9;margin:4px 0 8px}
+  .hero-text{margin-top:12px}
+  .hero-actions{margin-top:20px}
   .video-toggle{top:74px;right:14px;min-height:40px;padding:6px 14px;font-size:.88rem}
 }
 /* ---------- Cinta ---------- */
@@ -169,14 +171,15 @@ ul,ol{padding:0;list-style:none}
 .ticks{margin:18px 0 12px;display:grid;gap:12px;flex:0 0 auto;align-content:start}
 .card .price-block{margin-top:auto}
 .card .price{margin-top:0}
-.price-launch{margin:0 0 2px;font:700 .88rem/1.15 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--gold-dark)}
-.card-best .price-launch{color:var(--gold-light)}
 .ticks li{position:relative;padding-left:32px;font-size:1.05rem;line-height:1.5}
 .ticks li::before{content:"";position:absolute;left:4px;top:.5em;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(181,138,46,.22)}
 .price{font-family:var(--serif);font-weight:600;font-size:3.6rem;line-height:1;color:var(--green)}
 .price .cur{font-family:var(--sans);font-size:1.2rem;font-weight:700;margin-right:6px;color:var(--gold-dark)}
 .price-note{font-size:.98rem;color:var(--ink-soft);margin:10px 0 0}
 .card .btn{margin-top:18px}
+.buy-note{margin:10px 0 0;font-size:1.02rem;line-height:1.45;color:var(--ink-soft)}
+.card-best .buy-note{color:#e8dfc6}
+
 .card-best{background:linear-gradient(170deg,var(--green-3),var(--green) 55%,var(--green-2));color:var(--cream);border-color:var(--gold-light);box-shadow:0 30px 70px -24px rgba(22,48,31,.8),0 0 0 6px rgba(232,200,114,.25)}
 .card-best .card-art{background:linear-gradient(135deg,#2b5a3a,#1a3a26)}
 .card-best .card-title,.card-best .price{color:var(--cream)}
@@ -253,6 +256,16 @@ ul,ol{padding:0;list-style:none}
 .license-cols>div:first-child li::before{content:"✓";color:#1e5a34}
 .license-cols>div:last-child li::before{content:"✕";color:#9c2f2f}
 .license .small{margin-top:18px}
+
+/* ---------- Cómo comprar ---------- */
+.guia{background:linear-gradient(180deg,var(--pink-soft),var(--cream) 55%)}
+.guia-pasos{list-style:none;display:grid;gap:16px;max-width:860px;padding:0;margin:0 auto}
+.guia-pasos li{display:flex;gap:18px;align-items:flex-start;background:var(--paper);border:2px solid #e6d3a0;border-radius:20px;padding:20px 22px}
+.guia-n{flex:0 0 auto;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--green);color:var(--gold-light);font:800 1.35rem/1 var(--sans)}
+.guia-pasos h3{font-family:var(--serif);font-weight:600;font-size:clamp(1.35rem,2.4vw,1.7rem);line-height:1.25;color:var(--green);margin:0 0 6px}
+.guia-pasos p{margin:0;color:var(--ink);font-size:1.08rem;line-height:1.5}
+.guia-avisos{max-width:860px;margin:22px auto 0;display:grid;gap:10px}
+.guia-avisos p{margin:0;font-size:1.08rem;line-height:1.5;color:var(--ink)}
 
 /* ---------- FAQ ---------- */
 .faq{background:var(--cream)}

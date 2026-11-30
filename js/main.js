@@ -1,14 +1,11 @@
 (function () {
   'use strict';
 
-  /* Enlaces de compra en Gumroad.
-     Cuando existan los packs 2 y 3, pega aquí sus URLs
-     (por ejemplo: https://leccionesdevida.gumroad.com/l/XXXX).
-     Mientras estén vacíos, esos botones no hacen nada. */
+  /* ?wanted=true abre el formulario de pago y salta la ficha del producto en inglés (ayuda Gumroad, art. 270). */
   var PRODUCTOS = {
-    magia: 'https://leccionesdevida.gumroad.com/l/uhfouv',
-    imprimir: 'https://leccionesdevida.gumroad.com/l/udxdum',
-    coleccion: 'https://leccionesdevida.gumroad.com/l/wkguzu'
+    magia: 'https://leccionesdevida.gumroad.com/l/uhfouv?wanted=true',
+    imprimir: 'https://leccionesdevida.gumroad.com/l/udxdum?wanted=true',
+    coleccion: 'https://leccionesdevida.gumroad.com/l/wkguzu?wanted=true'
   };
 
   var root = document.documentElement;
