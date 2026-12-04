@@ -48,10 +48,8 @@ ul,ol{padding:0;list-style:none}
 
 /* ---------- Cabecera ---------- */
 .site-header{background:linear-gradient(to bottom,rgba(251,244,228,.94),rgba(251,244,228,0));position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px clamp(16px,3vw,40px);transition:background .35s,box-shadow .35s,padding .35s}
+.site-header > .btn{margin-left:auto}
 .site-header.solid{background:rgba(251,244,228,.92);backdrop-filter:blur(12px);box-shadow:0 8px 30px -18px rgba(22,48,31,.5);padding-block:8px}
-.brand{display:flex;flex-direction:column;line-height:1;text-decoration:none;color:var(--green)}
-.brand-script{font-family:var(--script);font-size:2rem;color:var(--gold-dark)}
-.brand-by{font-family:var(--serif);font-style:italic;font-weight:500;font-size:1rem;margin-top:-2px;color:var(--green)}
 .nav{display:none;gap:22px}
 .nav a{text-decoration:none;color:var(--green);font-weight:700;font-size:1.02rem;padding:8px 2px;border-bottom:2px solid transparent}
 .nav a:hover{border-color:var(--gold)}
@@ -71,9 +69,9 @@ ul,ol{padding:0;list-style:none}
 .hero-media.ready video{opacity:1}
 .hero-scrim{position:absolute;inset:0;background:linear-gradient(to top,rgba(251,244,228,.98) 0%,rgba(251,244,228,.92) 38%,rgba(251,244,228,.35) 62%,rgba(251,244,228,0) 80%)}
 .hero-content{position:relative;z-index:2;width:min(1180px,100% - 40px);margin-inline:auto;padding:120px 0 96px}
-.hero-logo{display:block;width:108px;height:auto;margin:0 auto 12px}
+.hero-logo{display:block;width:86px;height:auto;margin:0 0 10px}
 @media (min-width:900px){
-  .hero-logo{width:148px;margin-bottom:18px}
+  .hero-logo{width:112px;margin-bottom:14px}
 }
 .eyebrow{font-family:var(--serif);font-size:1.3rem;color:var(--green);letter-spacing:.04em}
 .eyebrow em{color:var(--gold-dark)}
@@ -294,6 +292,7 @@ details p+p{margin-top:-8px}
 .site-footer{background:var(--green-2);color:#e9dfc6;padding:60px 0 26px}
 .foot-grid{display:grid;gap:34px;grid-template-columns:1fr}
 @media (min-width:820px){.foot-grid{grid-template-columns:1.2fr 1.2fr 1.2fr}}
+.brand-script{font-family:var(--script);font-size:2rem;color:var(--gold-dark)}
 .foot-brand{font-size:2.6rem;color:var(--gold-light)}
 .foot-by{font-family:var(--serif);font-style:italic;font-size:1.3rem;margin-bottom:12px}
 .foot-h{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.85rem;color:var(--gold-light);margin-bottom:12px}
